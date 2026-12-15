@@ -23,5 +23,6 @@
 /scripts/report_bound.py -text
 /scripts/verify.py -text
 /tests/__init__.py -text
+/tests/cases.json -text
 /tests/support.py -text
 /tests/test_lab.py -text
